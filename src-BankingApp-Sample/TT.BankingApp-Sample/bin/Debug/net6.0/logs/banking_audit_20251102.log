@@ -1,0 +1,28 @@
+[2025-11-02 17:45:07.894] [Info] User:SYSTEM | Action:BankingAuditLogger initialized
+[2025-11-02 17:45:07.896] [Info] User:Ajay N | Action:Account Created: #123456
+[2025-11-02 17:45:07.896] [Info] User:Account#123456 | Action:Deposit: ₹ 1,000.00
+[2025-11-02 17:45:07.897] [Info] User:Account#123456 | Action:Withdrawal: ₹ 500.00
+[2025-11-02 17:45:07.898] [Warning] User:Account#123456 | Action:Transfer to #789012: ₹ 200.00
+[2025-11-02 17:45:07.899] [Error] User:Account#999999 | Action:Transaction Failed: Account not found
+[2025-11-02 17:45:15.074] [Info] User:SYSTEM | Action:BankingAuditLogger shutting down
+[2025-11-02 17:46:29.005] [Info] User:SYSTEM | Action:BankingAuditLogger initialized
+[2025-11-02 17:46:29.007] [Info] User:Ajay N | Action:Account Created: #123456
+[2025-11-02 17:46:29.008] [Info] User:Account#123456 | Action:Deposit: ₹ 1,000.00
+[2025-11-02 17:46:29.008] [Info] User:Account#123456 | Action:Withdrawal: ₹ 500.00
+[2025-11-02 17:46:29.009] [Warning] User:Account#123456 | Action:Transfer to #789012: ₹ 200.00
+[2025-11-02 17:46:29.020] [Error] User:Account#999999 | Action:Transaction Failed: Account not found
+[2025-11-02 17:46:30.547] [Info] User:SYSTEM | Action:BankingAuditLogger shutting down
+[2025-11-02 17:46:39.013] [Info] User:SYSTEM | Action:BankingAuditLogger initialized
+[2025-11-02 17:46:39.020] [Info] User:Ajay N | Action:Account Created: #123456
+[2025-11-02 17:46:39.020] [Info] User:Account#123456 | Action:Deposit: ₹ 1,000.00
+[2025-11-02 17:46:39.021] [Info] User:Account#123456 | Action:Withdrawal: ₹ 500.00
+[2025-11-02 17:46:39.021] [Warning] User:Account#123456 | Action:Transfer to #789012: ₹ 200.00
+[2025-11-02 17:46:39.027] [Error] User:Account#999999 | Action:Transaction Failed: Account not found
+[2025-11-02 17:46:40.330] [Info] User:SYSTEM | Action:BankingAuditLogger shutting down
+[2025-11-02 17:48:51.456] [Info] User:SYSTEM | Action:BankingAuditLogger initialized
+[2025-11-02 17:48:51.458] [Info] User:Ajay N | Action:Account Created: #123456
+[2025-11-02 17:48:51.458] [Info] User:Account#123456 | Action:Deposit: ₹ 1,000.00
+[2025-11-02 17:48:51.459] [Info] User:Account#123456 | Action:Withdrawal: ₹ 500.00
+[2025-11-02 17:48:51.460] [Warning] User:Account#123456 | Action:Transfer to #789012: ₹ 200.00
+[2025-11-02 17:48:51.461] [Error] User:Account#999999 | Action:Transaction Failed: Account not found
+[2025-11-02 17:48:53.909] [Info] User:SYSTEM | Action:BankingAuditLogger shutting down

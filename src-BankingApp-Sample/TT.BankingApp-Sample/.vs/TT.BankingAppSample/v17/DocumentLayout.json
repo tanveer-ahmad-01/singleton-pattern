@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src-BankingApp-Sample\\TT.BankingApp-Sample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2E46B6-7FD2-4538-6936-343E13B2761E}|TT.BankingAppSample.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src-bankingapp-sample\\tt.bankingapp-sample\\tt.singletonpatternexamples.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A2E46B6-7FD2-4538-6936-343E13B2761E}|TT.BankingAppSample.csproj|solutionrelative:tt.singletonpatternexamples.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2E46B6-7FD2-4538-6936-343E13B2761E}|TT.BankingAppSample.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src-bankingapp-sample\\tt.bankingapp-sample\\tt.program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A2E46B6-7FD2-4538-6936-343E13B2761E}|TT.BankingAppSample.csproj|solutionrelative:tt.program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2E46B6-7FD2-4538-6936-343E13B2761E}|TT.BankingAppSample.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src-bankingapp-sample\\tt.bankingapp-sample\\tt.bankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A2E46B6-7FD2-4538-6936-343E13B2761E}|TT.BankingAppSample.csproj|solutionrelative:tt.bankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2E46B6-7FD2-4538-6936-343E13B2761E}|TT.BankingAppSample.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src-bankingapp-sample\\tt.bankingapp-sample\\tt.bankingauditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A2E46B6-7FD2-4538-6936-343E13B2761E}|TT.BankingAppSample.csproj|solutionrelative:tt.bankingauditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TT.SingletonPatternExamples.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src-BankingApp-Sample\\TT.BankingApp-Sample\\TT.SingletonPatternExamples.cs",
+              "RelativeDocumentMoniker": "TT.SingletonPatternExamples.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src-BankingApp-Sample\\TT.BankingApp-Sample\\TT.SingletonPatternExamples.cs",
+              "RelativeToolTip": "TT.SingletonPatternExamples.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:31:08.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TT.Program.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src-BankingApp-Sample\\TT.BankingApp-Sample\\TT.Program.cs",
+              "RelativeDocumentMoniker": "TT.Program.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src-BankingApp-Sample\\TT.BankingApp-Sample\\TT.Program.cs",
+              "RelativeToolTip": "TT.Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:31:06.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TT.BankingService.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src-BankingApp-Sample\\TT.BankingApp-Sample\\TT.BankingService.cs",
+              "RelativeDocumentMoniker": "TT.BankingService.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src-BankingApp-Sample\\TT.BankingApp-Sample\\TT.BankingService.cs",
+              "RelativeToolTip": "TT.BankingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:31:05.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TT.BankingAuditLogger.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src-BankingApp-Sample\\TT.BankingApp-Sample\\TT.BankingAuditLogger.cs",
+              "RelativeDocumentMoniker": "TT.BankingAuditLogger.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src-BankingApp-Sample\\TT.BankingApp-Sample\\TT.BankingAuditLogger.cs",
+              "RelativeToolTip": "TT.BankingAuditLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:31:00.978Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
