@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src\\databaseconnectionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|solutionrelative:databaseconnectionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src\\configurationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|solutionrelative:configurationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src\\basicsingleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|solutionrelative:basicsingleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|solutionrelative:applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src\\applicationlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|solutionrelative:applicationlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|e:\\tanveer\\git\\designpattern\\creationalpattern\\singleton-pattern\\src\\lazysingleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0FA2A7-22A9-FDFC-EB26-7FD71DFBAEF6}|TT.SingletonPattern.csproj|solutionrelative:lazysingleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfigurationManager.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\ConfigurationManager.cs",
+              "RelativeDocumentMoniker": "ConfigurationManager.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\ConfigurationManager.cs",
+              "RelativeToolTip": "ConfigurationManager.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAcwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:32:57.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationLogger.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\ApplicationLogger.cs",
+              "RelativeDocumentMoniker": "ApplicationLogger.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\ApplicationLogger.cs",
+              "RelativeToolTip": "ApplicationLogger.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAUwBMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:33:38.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAiDnM4fX/vxkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:24:36.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationService.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\ApplicationService.cs",
+              "RelativeDocumentMoniker": "ApplicationService.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\ApplicationService.cs",
+              "RelativeToolTip": "ApplicationService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvzoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:33:50.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BasicSingleton.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\BasicSingleton.cs",
+              "RelativeDocumentMoniker": "BasicSingleton.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\BasicSingleton.cs",
+              "RelativeToolTip": "BasicSingleton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:33:56.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseConnectionManager.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\DatabaseConnectionManager.cs",
+              "RelativeDocumentMoniker": "DatabaseConnectionManager.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\DatabaseConnectionManager.cs",
+              "RelativeToolTip": "DatabaseConnectionManager.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAywHQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:34:04.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LazySingleton.cs",
+              "DocumentMoniker": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\LazySingleton.cs",
+              "RelativeDocumentMoniker": "LazySingleton.cs",
+              "ToolTip": "E:\\Tanveer\\GIT\\DesignPattern\\CreationalPattern\\singleton-pattern\\src\\LazySingleton.cs",
+              "RelativeToolTip": "LazySingleton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:34:10.245Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

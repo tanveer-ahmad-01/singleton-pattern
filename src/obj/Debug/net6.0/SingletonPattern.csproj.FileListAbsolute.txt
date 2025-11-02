@@ -1,0 +1,14 @@
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\bin\Debug\net6.0\SingletonPattern.exe
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\bin\Debug\net6.0\SingletonPattern.deps.json
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\bin\Debug\net6.0\SingletonPattern.runtimeconfig.json
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\bin\Debug\net6.0\SingletonPattern.dll
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\bin\Debug\net6.0\SingletonPattern.pdb
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\obj\Debug\net6.0\SingletonPattern.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\obj\Debug\net6.0\SingletonPattern.AssemblyInfoInputs.cache
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\obj\Debug\net6.0\SingletonPattern.AssemblyInfo.cs
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\obj\Debug\net6.0\SingletonPattern.csproj.CoreCompileInputs.cache
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\obj\Debug\net6.0\SingletonPattern.dll
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\obj\Debug\net6.0\refint\SingletonPattern.dll
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\obj\Debug\net6.0\SingletonPattern.pdb
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\obj\Debug\net6.0\SingletonPattern.genruntimeconfig.cache
+E:\Tanveer\GIT\DesignPattern\CreationalPattern\Singleton\obj\Debug\net6.0\ref\SingletonPattern.dll

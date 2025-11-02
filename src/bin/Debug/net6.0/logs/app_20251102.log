@@ -1,0 +1,40 @@
+[2025-11-02 16:37:47.338] [Information] ApplicationLogger initialized
+[2025-11-02 16:37:47.340] [Information] Application started
+[2025-11-02 16:37:47.340] [Warning] This is a warning message
+[2025-11-02 16:37:47.341] [Error] An error occurred in module X
+[2025-11-02 16:37:47.342] [Information] Processing user request
+[2025-11-02 16:37:47.343] [Critical] Critical system failure!
+[2025-11-02 16:37:47.409] [Information] ApplicationService initialized
+[2025-11-02 16:37:47.410] [Information] Application Starting
+[2025-11-02 16:37:47.410] [Information] Loading application configuration...
+[2025-11-02 16:37:47.411] [Information] Processing request from User123 for action: GetProductDetails
+[2025-11-02 16:37:47.512] [Information] Request completed successfully for User123
+[2025-11-02 16:37:47.513] [Information] Processing request from User456 for action: UpdateInventory
+[2025-11-02 16:37:47.625] [Information] Request completed successfully for User456
+[2025-11-02 16:37:47.626] [Information] Processing request from User789 for action: GenerateReport
+[2025-11-02 16:37:47.743] [Information] Request completed successfully for User789
+[2025-11-02 16:37:47.744] [Information] Performing database operations...
+[2025-11-02 16:37:47.773] [Information] Total database connections created: 2
+[2025-11-02 16:37:47.774] [Information] ApplicationService initialized
+[2025-11-02 16:37:47.775] [Information] Application Shutting Down
+[2025-11-02 16:37:47.775] [Information] ApplicationLogger shutting down
+[2025-11-02 16:47:35.511] [Information] ApplicationLogger initialized
+[2025-11-02 16:47:35.513] [Information] Application started
+[2025-11-02 16:47:35.513] [Warning] This is a warning message
+[2025-11-02 16:47:35.514] [Error] An error occurred in module X
+[2025-11-02 16:47:35.515] [Information] Processing user request
+[2025-11-02 16:47:35.515] [Critical] Critical system failure!
+[2025-11-02 16:47:38.307] [Information] ApplicationService initialized
+[2025-11-02 16:47:38.307] [Information] Application Starting
+[2025-11-02 16:47:38.308] [Information] Loading application configuration...
+[2025-11-02 16:47:38.308] [Information] Processing request from User123 for action: GetProductDetails
+[2025-11-02 16:47:38.409] [Information] Request completed successfully for User123
+[2025-11-02 16:47:38.410] [Information] Processing request from User456 for action: UpdateInventory
+[2025-11-02 16:47:38.516] [Information] Request completed successfully for User456
+[2025-11-02 16:47:38.516] [Information] Processing request from User789 for action: GenerateReport
+[2025-11-02 16:47:38.617] [Information] Request completed successfully for User789
+[2025-11-02 16:47:38.617] [Information] Performing database operations...
+[2025-11-02 16:47:38.634] [Information] Total database connections created: 2
+[2025-11-02 16:47:38.635] [Information] ApplicationService initialized
+[2025-11-02 16:47:38.636] [Information] Application Shutting Down
+[2025-11-02 16:47:38.637] [Information] ApplicationLogger shutting down
